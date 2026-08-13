@@ -1,0 +1,5 @@
+<ul>
+  @for (tarea of tareas(); track tarea.id) {
+    <li [class.completada]="tarea.hecha" [class.incompleta]="!tarea.hecha">{{ tarea.texto }}</li>
+  }
+</ul>
