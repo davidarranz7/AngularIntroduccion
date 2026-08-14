@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Tareas } from '../../services/tareas';
 
 @Component({
   selector: 'app-agregar-tarea',
@@ -6,4 +7,6 @@ import { Component } from '@angular/core';
   templateUrl: './agregar-tarea.html',
   styleUrl: './agregar-tarea.css',
 })
-export class AgregarTarea {}
+export class AgregarTarea {
+  protected readonly tareasService = inject(Tareas);
+}

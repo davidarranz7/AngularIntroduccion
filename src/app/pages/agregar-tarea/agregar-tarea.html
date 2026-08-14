@@ -1,1 +1,2 @@
-<p>agregar-tarea works!</p>
+<input #nuevaTarea type="text" placeholder="Escribe una tarea nueva">
+<button (click)="tareasService.agregarTarea(nuevaTarea.value); nuevaTarea.value=''">Añadir</button>

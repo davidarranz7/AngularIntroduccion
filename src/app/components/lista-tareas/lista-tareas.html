@@ -1,9 +1,7 @@
 <ul>
-  @for (tarea of tareas(); track tarea.id) {
-    <li (click)="marcarHecha(tarea.id)" [class.completada]="tarea.hecha" [class.incompleta]="!tarea.hecha">{{ tarea.texto }}</li>
+  @for (tarea of tareasService.tareas(); track tarea.id) {
+    <li (click)="tareasService.marcarHecha(tarea.id)" [class.completada]="tarea.hecha" [class.incompleta]="!tarea.hecha">{{ tarea.texto }}</li>
   }
   
 </ul>
 
-<input #nuevaTarea type="text" placeholder="Escribe una tarea nueva">
-<button (click)="agregarTarea(nuevaTarea.value); nuevaTarea.value=''">Añadir</button>
