@@ -27,4 +27,23 @@ export class ListaTareas {
       hecha: true
     }
   ])
+
+  agregarTarea(texto: string){
+    this.tareas.update(arrayActual => [
+      ...arrayActual,
+      {
+        id: arrayActual.length +1,
+        texto: texto,
+        hecha: false
+      }
+    ]);
+  }
+
+  marcarHecha(id: number) {
+    this.tareas.update(arrayActual =>
+      arrayActual.map(tarea =>
+        tarea.id === id ? {...tarea,hecha: !tarea.hecha } : tarea
+      )
+    );
+  }
 }
