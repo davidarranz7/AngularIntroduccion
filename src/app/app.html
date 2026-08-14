@@ -1,8 +1,6 @@
-<p>{{ title() }}</p>
 
-<button (click)="saludar()">Saludar</button>
-<button [disabled]="bloqueado()">Enviar</button>
-
-<app-lista-tareas></app-lista-tareas>
-
+<nav>
+    <a routerLink="/">Home</a>
+    <a routerLink="/agregarTarea">Agregar Tarea</a>
+</nav>
 <router-outlet />
